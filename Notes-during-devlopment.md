@@ -1,0 +1,5 @@
+Welcome to the vevit-v4 wiki!
+
+
+# Environment variables
+* frontend_url needs to include https or http in the befining
